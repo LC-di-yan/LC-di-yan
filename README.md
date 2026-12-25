@@ -46,7 +46,7 @@
 
 | 项目 | 简介 |
 | :-- | :-- |
-| **[Lincan-Travel-Assistant-Agent](https://github.com/LC-di-yan/Lincan-Travel-Assistant-Agent)** | 多智能体差旅助手 · AgentScope + FastAPI + React 19 · Milvus RAG |
+| **[Lincan-Travel-Assistant-Agent](https://github.com/LC-di-yan/Lincan-Travel-Assistant-Agent)** | 多智能体差旅助手 · AgentScope + FastAPI + React 19 · 树索引 BM25 RAG |
 | **[HeteroAgent](https://github.com/LC-di-yan/HeteroAgent)** | 企业级智能客服多 Agent 工作台 · LangGraph + FastAPI · 合规审查 / HITL 审批 |
 | **[VidDownAI](https://github.com/LC-di-yan/universal-video-downloader)** | 全栈视频解析下载工具 · Vue 3 + Flask + yt-dlp + DeepSeek |
 | **[Cloud-Partner-Platform](https://github.com/LC-di-yan/Cloud-Partner-Platform)** | 云聚伙伴平台 · Spring Boot：用户管理 / 内容发布 / ES 搜索 / 微信集成 |
